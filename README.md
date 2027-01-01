@@ -1,12 +1,12 @@
 # Dancan Mibei
 
-**Junior Software Engineer | Backend, Web, Android, and Data Development**
+**Junior Software Engineer | Backend, Web, Android, and Data Engineering**
 
-I am a software engineer based in Nairobi, Kenya, specializing in backend and web application development, with growing interests in Android development and data analysis. I work primarily with Python, Django, Django REST Framework, SQL, PostgreSQL, HTML, and CSS, building secure APIs and practical, user-focused software.
+I am a software engineer based in Nairobi, Kenya, specializing in backend and web application development, with growing interests in Android development and data engineering. I work primarily with Python, Django, Django REST Framework, SQL, PostgreSQL, HTML, and CSS, building secure APIs and practical, user-focused software.
 
 My experience includes backend API development, authentication, data validation, database integration, API testing, application debugging, and security testing. I have contributed to healthcare, software testing, IT support, and digital design projects, including Imara Care, an asthma management platform that uses patient data and machine-learning techniques to support severity and trend analysis.
 
-I am passionate about creating reliable, secure, and accessible applications that address real-world problems and continuously strengthening my skills in Android development, data analysis, Python, application security, artificial intelligence, and modern software development.
+I am passionate about creating reliable, secure, and accessible applications that address real-world problems and continuously strengthening my skills in Android development, data engineering, Python, application security, artificial intelligence, and modern software development.
 
 ## Technical Skills
 
@@ -14,7 +14,7 @@ I am passionate about creating reliable, secure, and accessible applications tha
 
 **Frameworks and Technologies:** Django REST Framework, Bootstrap CSS
 
-**Mobile and Data:** Android development, data analysis, PostgreSQL
+**Mobile and Data:** Android development, data engineering, PostgreSQL
 
 **Testing:** API testing, secure software testing, bug reporting
 
